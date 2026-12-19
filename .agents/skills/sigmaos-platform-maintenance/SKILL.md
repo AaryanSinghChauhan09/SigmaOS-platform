@@ -1,6 +1,6 @@
 ---
 name: sigmaos-platform-maintenance
-description: Maintain SigmaOS-platform (sigmaos): Maintain SigmaOS-platform implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-platform (sigmaos): Maintain SigmaOS-platform implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-platform Maintenance & Parity Skill
