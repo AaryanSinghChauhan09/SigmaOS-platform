@@ -1,5 +1,6 @@
 [component]
 name = "platform"
+description = "CLI for sigmaos-platform"
 id = "sigmaos-platform"
 kind = "component"
 license = "GPL-3.0-or-later"
