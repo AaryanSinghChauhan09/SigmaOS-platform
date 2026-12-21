@@ -1,6 +1,6 @@
 # SigmaOS-platform Component Wiki
 
-SigmaOS SigmaOS-platform component
+CLI for sigmaos-platform
 
 ## Overview
 
