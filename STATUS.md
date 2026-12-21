@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -platform component
+- **Description:** CLI for sigmaos-platform
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `platform` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
