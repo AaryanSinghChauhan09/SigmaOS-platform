@@ -6,7 +6,7 @@ CLI for sigmaos-platform
 
 SigmaOS-platform is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-platform`
 
 **Depends on:** (none)
 
