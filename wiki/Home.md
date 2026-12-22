@@ -1,10 +1,10 @@
 # SigmaOS-platform
 
-CLI for sigmaos-platform.
+Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release.
 
 ## Overview
 
-`SigmaOS-platform` — CLI for sigmaos-platform. It follows the fleet-wide
+`SigmaOS-platform` — Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

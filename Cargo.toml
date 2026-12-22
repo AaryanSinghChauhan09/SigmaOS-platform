@@ -3,7 +3,7 @@ name = "sigmaos-platform"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "CLI for sigmaos-platform"
+description = "Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }

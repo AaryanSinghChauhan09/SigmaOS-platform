@@ -1,10 +1,10 @@
 # SigmaOS-platform Component Wiki
 
-CLI for sigmaos-platform
+Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release
 
 ## Overview
 
-SigmaOS-platform is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-platform`
 

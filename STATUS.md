@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-platform
+- **Description:** Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `platform` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

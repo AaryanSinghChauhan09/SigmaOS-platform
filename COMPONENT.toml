@@ -1,6 +1,6 @@
 [component]
 name = "platform"
-description = "CLI for sigmaos-platform"
+description = "Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release"
 id = "sigmaos-platform"
 kind = "component"
 license = "GPL-3.0-or-later"
