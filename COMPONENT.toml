@@ -1,5 +1,5 @@
 [component]
-name = "platform"
+name = "SigmaOS-platform"
 description = "Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release"
 id = "sigmaos-platform"
 kind = "component"
